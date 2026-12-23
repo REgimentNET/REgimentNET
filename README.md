@@ -1,5 +1,5 @@
 <p align="center">
- <img src="https://discord.com/channels/1570630524148518952/1570630524643577930"
+ <img src="Untitled104_20261107015702 (1).webp" width="250">
    </p>
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=REgimentNET&label=APPLES&color=blue&style=flat" />
