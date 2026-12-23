@@ -25,15 +25,15 @@ new ways to make the community a little brighter. still in ALPHA mode
   STAY TURNED for more information yet to be added soon !!
 
   <p align="center">
-   <img src="" />
+   <img src="Screenshot_2026-11-10_215506.webp" />
   <p align="center">
-   <img src="" />
+   <img src="Screenshot_2026-11-10_at_12.30.57_PM-1-1.webp" />
   <p align="center">
-   <img src="" />
+   <img src="Screenshot_2026-12-05-17-22-37-446-1-1.webp" />
   <p align="center">
-   <img src="" />
+   <img src="Screenshot_2026-12-21-23-13-14-729-1-1.webp" />
   <p align="center">
-   <img src="i" />
+   <img src="image-5-1-1.webp" />
 </details>
 
 
