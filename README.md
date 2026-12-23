@@ -25,7 +25,15 @@ new ways to make the community a little brighter. still in ALPHA mode
   STAY TURNED for more information yet to be added soon !!
 
   <p align="center">
-   <img src="image-5-1-1.webp" />
+   <img src="" />
+  <p align="center">
+   <img src="" />
+  <p align="center">
+   <img src="" />
+  <p align="center">
+   <img src="" />
+  <p align="center">
+   <img src="i" />
 </details>
 
 
